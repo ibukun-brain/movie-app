@@ -1,6 +1,8 @@
 # Movie App
 
 A cross-platform movie and TV show browser built with Expo and React Native, powered by [The Movie Database (TMDB)](https://www.themoviedb.org/) API. Runs on iOS, Android, and the web from a single codebase.
+<img width="488" height="1033" alt="home" src="https://github.com/user-attachments/assets/18bead66-713c-4526-acc9-bd3ca0ca70ee" />
+
 
 ## Features
 
